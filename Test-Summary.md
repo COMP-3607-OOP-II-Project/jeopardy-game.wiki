@@ -19,7 +19,7 @@ The project includes a comprehensive suite of unit tests to ensure correct funct
    * Results: All tests passed successfully, confirming accurate score tracking.
 
 
-2. QuestionTest
+## 2. QuestionTest
 
 
    * Purpose: Ensure proper handling of questions and answers.
@@ -40,7 +40,7 @@ The project includes a comprehensive suite of unit tests to ensure correct funct
    * Results: All tests passed; questions respond correctly to user input.
 
 
-3. JSONParser Test
+## 3. JSONParser Test
 
 
    * Purpose: Load question data from JSON files reliably.
@@ -55,7 +55,7 @@ The project includes a comprehensive suite of unit tests to ensure correct funct
 
    * Results: JSON parser successfully loaded all questions with accurate field values, confirming proper JSON data handling.
 
-4. CSV Logging Test
+## 4. CSV Logging Test
 
 
    * Purpose: Verify that game events are correctly written to a CSV log file.
@@ -76,7 +76,7 @@ The project includes a comprehensive suite of unit tests to ensure correct funct
 
    * Results: All checks passed, confirming that event logging and CSV file generation work correctly.
 
-5. CSVParser Test
+## 5. CSVParser Test
 
 
    * Purpose: Validate that question data loads correctly from a CSV file.
@@ -95,7 +95,7 @@ The project includes a comprehensive suite of unit tests to ensure correct funct
 
    * Results: CSV questions were parsed successfully with correct field values, confirming reliable question loading.
 
-6. Event Test
+## 6. Event Test
 
 
    * Purpose: Ensure proper initialization of Event objects.
@@ -111,7 +111,7 @@ The project includes a comprehensive suite of unit tests to ensure correct funct
 
    * Results:All event fields were initialized correctly, confirming accurate event construction.
 
-7. GameBoard Test
+## 7. GameBoard Test
 
 
    * Purpose: Verify that the game board grid is built correctly from categories and questions.
@@ -129,7 +129,7 @@ The project includes a comprehensive suite of unit tests to ensure correct funct
 
    * Results: The grid structure matched expectations, confirming correct game board generation.
 
-8. GameOver Test
+## 8. GameOver Test
 
 
    * Purpose: Confirm that the game correctly identifies when all questions have been answered.
@@ -150,7 +150,7 @@ The project includes a comprehensive suite of unit tests to ensure correct funct
 
    * Results: Game-over logic functioned correctly in both scenarios.
 
-9. GameReport Test
+## 9. GameReport Test
 
 
    * Purpose: Validate generation of full game reports from event history.
@@ -171,7 +171,7 @@ The project includes a comprehensive suite of unit tests to ensure correct funct
 
    * Results: Report file was generated successfully with all expected details.
 
-10. XMLParser Test
+## 10. XMLParser Test
 
 
    * Purpose: Load question data from XML files reliably.
