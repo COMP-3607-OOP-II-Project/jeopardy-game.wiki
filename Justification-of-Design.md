@@ -1,4 +1,4 @@
-Justification of Design:
+# Justification of Design:
 The design of our Jeopardy game was guided by the goals of modularity, extensibility, and maintainability, which are critical in professional software development. We chose a pattern-driven approach, incorporating the Template Method, Observer, Command, and Strategy patterns, each serving a specific architectural purpose:
 
 Template Method: Provides a consistent and predictable game flow, ensuring that all games follow the same lifecycle while allowing specific implementations, such as JeopardyGame, to customize individual steps. This separation of structure and behavior simplifies future expansion to other game types.
