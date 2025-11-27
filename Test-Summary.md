@@ -95,91 +95,99 @@ The project includes a comprehensive suite of unit tests to ensure correct funct
 
    * Results: CSV questions were parsed successfully with correct field values, confirming reliable question loading.
 
-Event Test
+6. Event Test
 
 
-Purpose: Ensure proper initialization of Event objects.
-Tests:
+   * Purpose: Ensure proper initialization of Event objects.
+
+   * Tests:
 
 
-Creating an event with full parameters.
+      * Creating an event with full parameters.
 
 
-Verifying all stored fields such as case ID, player, activity, category, value, answer, result, and score.
+      * Verifying all stored fields such as case ID, player, activity, category, value, answer, result, and score.
 
 
-Results:All event fields were initialized correctly, confirming accurate event construction.
+   * Results:All event fields were initialized correctly, confirming accurate event construction.
 
-GameBoard Test
-
-
-Purpose: Verify that the game board grid is built correctly from categories and questions.
-Tests:
+7. GameBoard Test
 
 
-Creating a list of questions across two categories.
+   * Purpose: Verify that the game board grid is built correctly from categories and questions.
+
+   * Tests:
 
 
-Building the game board grid.
+      * Creating a list of questions across two categories.
 
 
-Checking that each question appears under the correct category column.
-Results: The grid structure matched expectations, confirming correct game board generation.
-GameOver Test
+      * Building the game board grid.
 
 
-Purpose: Confirm that the game correctly identifies when all questions have been answered.
-Tests:
+      * Checking that each question appears under the correct category column.
+
+   * Results: The grid structure matched expectations, confirming correct game board generation.
+
+8. GameOver Test
 
 
-Initial game setup with unanswered questions.
+   * Purpose: Confirm that the game correctly identifies when all questions have been answered.
+
+   * Tests:
 
 
-Checking that isGameOver() returns false at the start.
+      * Initial game setup with unanswered questions.
 
 
-Marking all questions as answered.
+      * Checking that isGameOver() returns false at the start.
 
 
-Confirming that isGameOver() returns true afterward.
-Results: Game-over logic functioned correctly in both scenarios.
-
-GameReport Test
+      * Marking all questions as answered.
 
 
-Purpose: Validate generation of full game reports from event history.
-Tests:
+      * Confirming that isGameOver() returns true afterward.
+
+   * Results: Game-over logic functioned correctly in both scenarios.
+
+9. GameReport Test
 
 
-Creating a sequence of events for a single player.
+   * Purpose: Validate generation of full game reports from event history.
+
+   * Tests:
 
 
-Updating the report generator with each event.
+      * Creating a sequence of events for a single player.
 
 
-Generating the final report text file.
+      * Updating the report generator with each event.
 
 
-Verifying that the report contains the player name, categories, question texts, and final score.
-Results: Report file was generated successfully with all expected details.
-
-XMLParser Test
+      * Generating the final report text file.
 
 
-Purpose: Load question data from XML files reliably.
-Tests:
+      * Verifying that the report contains the player name, categories, question texts, and final score.
+
+   * Results: Report file was generated successfully with all expected details.
+
+10. XMLParser Test
 
 
-Parsing a sample XML file containing 25 questions.
+   * Purpose: Load question data from XML files reliably.
+   * Tests:
 
 
-Verifying that all question fields load correctly after parsing.
-Results: XML parser successfully loaded all questions with accurate field values, confirming proper XML data handling.
+      * Parsing a sample XML file containing 25 questions.
+
+
+      * Verifying that all question fields load correctly after parsing.
+   *Results: XML parser successfully loaded all questions with accurate field values, confirming proper XML data handling.
 
 
 
 Observations:
-Tests assume properly formatted JSON and XML files.
+   * Tests assume properly formatted JSON and XML files.
 
 
-Edge cases, such as missing or malformed files, can be handled in future iterations.
+   * Edge cases, such as missing or malformed files, can be handled in future iterations.
