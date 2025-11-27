@@ -53,44 +53,47 @@ The project includes a comprehensive suite of unit tests to ensure correct funct
 
       * Verifying that all question fields load correctly after parsing.
 
-   *Results: JSON parser successfully loaded all questions with accurate field values, confirming proper JSON data handling.
+   * Results: JSON parser successfully loaded all questions with accurate field values, confirming proper JSON data handling.
 
-CSV Logging Test
-
-
-Purpose: Verify that game events are correctly written to a CSV log file.
+4. CSV Logging Test
 
 
-Tests:
+   * Purpose: Verify that game events are correctly written to a CSV log file.
 
 
-Logging a sample event into the system.
+   * Tests:
 
 
-Writing logged events to a CSV file.
-Checking that the CSV file is created and not empty.
+      * Logging a sample event into the system.
 
 
-Verifying that key fields (case ID, actor, activity, result) appear in the CSV row.
-Results: All checks passed, confirming that event logging and CSV file generation work correctly.
+      * Writing logged events to a CSV file.
 
-CSVParser Test
-
-
-Purpose: Validate that question data loads correctly from a CSV file.
+      * Checking that the CSV file is created and not empty.
 
 
-Tests:
+      * Verifying that key fields (case ID, actor, activity, result) appear in the CSV row.
+
+   * Results: All checks passed, confirming that event logging and CSV file generation work correctly.
+
+5. CSVParser Test
 
 
-Parsing a CSV file containing 25 questions.
+   * Purpose: Validate that question data loads correctly from a CSV file.
 
 
-Verifying the total number of questions loaded.
+   * Tests:
 
 
-Checking that all fields (category, value, text, options, correct answer) are accurate for selected questions.
-Results: CSV questions were parsed successfully with correct field values, confirming reliable question loading.
+      * Parsing a CSV file containing 25 questions.
+
+
+      * Verifying the total number of questions loaded.
+
+
+      * Checking that all fields (category, value, text, options, correct answer) are accurate for selected questions.
+
+   * Results: CSV questions were parsed successfully with correct field values, confirming reliable question loading.
 
 Event Test
 
