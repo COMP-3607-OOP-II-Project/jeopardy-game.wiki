@@ -19,39 +19,41 @@ The project includes a comprehensive suite of unit tests to ensure correct funct
    * Results: All tests passed successfully, confirming accurate score tracking.
 
 
-QuestionTest
+2. QuestionTest
 
 
-Purpose: Ensure proper handling of questions and answers.
+   * Purpose: Ensure proper handling of questions and answers.
 
 
-Tests:
+   * Tests:
 
 
-Correctly identifies answers as correct or incorrect, including case-insensitive checks.
+      * Correctly identifies answers as correct or incorrect, including case-insensitive checks.
 
 
-Tracks whether a question has been answered.
+      * Tracks whether a question has been answered.
 
 
-Validates that all question fields (category, value, text, options, correct answer) are correctly set.
+      * Validates that all question fields (category, value, text, options, correct answer) are correctly set.
 
 
-Results: All tests passed; questions respond correctly to user input.
+   * Results: All tests passed; questions respond correctly to user input.
 
 
-JSONParser Test
+3. JSONParser Test
 
 
-Purpose: Load question data from JSON files reliably.
-Tests:
+   * Purpose: Load question data from JSON files reliably.
+
+   * Tests:
 
 
-Parsing a sample JSON file containing 25 questions.
+      * Parsing a sample JSON file containing 25 questions.
 
 
-Verifying that all question fields load correctly after parsing.
-Results: JSON parser successfully loaded all questions with accurate field values, confirming proper JSON data handling.
+      * Verifying that all question fields load correctly after parsing.
+
+   *Results: JSON parser successfully loaded all questions with accurate field values, confirming proper JSON data handling.
 
 CSV Logging Test
 
