@@ -19,12 +19,11 @@
 2. Ensure that the question files are in the correct folder:
 
 
-* sample_game_JSON.json for JSON questions.
+   * sample_game_JSON.json for JSON questions.
 
+   * sample_game_XML.xml for XML questions.
 
-* sample_game_XML.xml for XML questions.
-
-* sample_game_CSV.CSV for CSV questions
+   * sample_game_CSV.CSV for CSV questions
 
 
 3. Maintain the folder structure as provided to ensure parsers locate files correctly.
