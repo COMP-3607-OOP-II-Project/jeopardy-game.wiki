@@ -1,7 +1,7 @@
 # Test Summary:
 The project includes a comprehensive suite of unit tests to ensure correct functionality of all core components. Testing was conducted using JUnit, covering the following areas:
 
-1. PlayerTest
+## 1. PlayerTest
 
 
    * Purpose: Verify score updates and initialization.
