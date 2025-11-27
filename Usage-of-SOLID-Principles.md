@@ -1,4 +1,4 @@
-Usage of SOLID Principles:
+# Usage of SOLID Principles:
 The system was designed following the SOLID principles to create a clean, maintainable, and flexible object-oriented structure:
 
 * Single Responsibility Principle (SRP): Each class has one clear job. For example, Logger only records events, JeopardyGame handles game logic, and CSVParser is responsible solely for parsing CSV files.
