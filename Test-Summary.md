@@ -13,7 +13,7 @@ The project includes a comprehensive suite of unit tests to ensure correct funct
       * Initial score is zero upon player creation.
 
 
-      *Scores update correctly when adding or subtracting points.
+      * Scores update correctly when adding or subtracting points.
 
 
    * Results: All tests passed successfully, confirming accurate score tracking.
