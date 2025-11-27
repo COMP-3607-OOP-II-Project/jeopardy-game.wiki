@@ -1,4 +1,4 @@
-Introduction
+# Introduction
 This project is the result of our Object-Oriented Programming coursework, completed by our group: Ana Duque-Hosein, Anya Dipnarine, and Kelly Ann Boodram. Our goal was to design and build a flexible and robust Jeopardy-style game for one to four players, including features like scoring, question management, and turn-based gameplay.
 The main parts of the project included:
 Game Architecture: Designing the core structure of the game using object-oriented principles, with maintainability and future updates in mind.
